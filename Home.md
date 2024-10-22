@@ -1,1 +1,1 @@
-Welcome to the CUA_ABAP wiki!
+Bienvenido a CUA_ABAP wiki!
